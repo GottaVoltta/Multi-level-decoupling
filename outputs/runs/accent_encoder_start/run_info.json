@@ -1,0 +1,40 @@
+{
+  "run_name": "accent_encoder_start",
+  "start_time": "2026-04-21 17:44:11",
+  "command": "train.py --config ./configs/default_config.yaml --device auto --max_steps 20 --run_name accent_encoder_start",
+  "device": "cpu",
+  "batches_per_epoch": 426,
+  "max_steps": 20,
+  "parameter_count": {
+    "total": 118872499,
+    "trainable": 2339651,
+    "frozen": 116532848
+  },
+  "train_hparams": {
+    "epochs": 10,
+    "batch_size": 4,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "grad_clip_norm": 5.0,
+    "seed": 42
+  },
+  "dataset": {
+    "cache_dir": "./data",
+    "sample_rate": 16000,
+    "max_audio_seconds": 8.0,
+    "accent_mapping_path": "./data/accent_cremad/manifests/speaker_to_accent_id.yaml",
+    "manifest_path": "./data/accent_cremad/manifests/cremad_accent_balanced_by_accent.jsonl"
+  },
+  "loss_weights": {
+    "task": 1.0,
+    "recon": 1.0,
+    "similarity": 0.2,
+    "independence": 0.5,
+    "independence_spk": 1.0,
+    "independence_emo": 1.0,
+    "kl": 0.01,
+    "adversarial": 0.5,
+    "adv_spk": 1.0,
+    "adv_emo": 1.0
+  }
+}

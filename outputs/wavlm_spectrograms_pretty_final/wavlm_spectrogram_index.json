@@ -1,0 +1,236 @@
+[
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id57_spk1005_african_american_Anger_1005_IEO_ANG_HI.png",
+    "source_file": "1005_IEO_ANG_HI.wav",
+    "accent_label": "african_american",
+    "emotion_name": "Anger",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id1328_spk1005_african_american_Disgust_1005_IEO_DIS_HI.png",
+    "source_file": "1005_IEO_DIS_HI.wav",
+    "accent_label": "african_american",
+    "emotion_name": "Disgust",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id2598_spk1005_african_american_Fear_1005_DFA_FEA_XX.png",
+    "source_file": "1005_DFA_FEA_XX.wav",
+    "accent_label": "african_american",
+    "emotion_name": "Fear",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id3871_spk1005_african_american_Happy_1005_IEO_HAP_LO.png",
+    "source_file": "1005_IEO_HAP_LO.wav",
+    "accent_label": "african_american",
+    "emotion_name": "Happy",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id5132_spk1005_african_american_Neutral_1005_IEO_NEU_XX.png",
+    "source_file": "1005_IEO_NEU_XX.wav",
+    "accent_label": "african_american",
+    "emotion_name": "Neutral",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id6227_spk1005_african_american_Sad_1005_DFA_SAD_XX.png",
+    "source_file": "1005_DFA_SAD_XX.wav",
+    "accent_label": "african_american",
+    "emotion_name": "Sad",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id250_spk1019_asian_Anger_1019_DFA_ANG_XX.png",
+    "source_file": "1019_DFA_ANG_XX.wav",
+    "accent_label": "asian",
+    "emotion_name": "Anger",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id1522_spk1019_asian_Disgust_1019_IEO_DIS_HI.png",
+    "source_file": "1019_IEO_DIS_HI.wav",
+    "accent_label": "asian",
+    "emotion_name": "Disgust",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id2792_spk1019_asian_Fear_1019_DFA_FEA_XX.png",
+    "source_file": "1019_DFA_FEA_XX.wav",
+    "accent_label": "asian",
+    "emotion_name": "Fear",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id4063_spk1019_asian_Happy_1019_DFA_HAP_XX.png",
+    "source_file": "1019_DFA_HAP_XX.wav",
+    "accent_label": "asian",
+    "emotion_name": "Happy",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id5297_spk1019_asian_Neutral_1019_DFA_NEU_XX.png",
+    "source_file": "1019_DFA_NEU_XX.wav",
+    "accent_label": "asian",
+    "emotion_name": "Neutral",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id6421_spk1019_asian_Sad_1019_DFA_SAD_XX.png",
+    "source_file": "1019_DFA_SAD_XX.wav",
+    "accent_label": "asian",
+    "emotion_name": "Sad",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id2_spk1001_caucasian_Anger_1001_IEO_ANG_LO.png",
+    "source_file": "1001_IEO_ANG_LO.wav",
+    "accent_label": "caucasian",
+    "emotion_name": "Anger",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id1282_spk1001_caucasian_Disgust_1001_TIE_DIS_XX.png",
+    "source_file": "1001_TIE_DIS_XX.wav",
+    "accent_label": "caucasian",
+    "emotion_name": "Disgust",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id2547_spk1001_caucasian_Fear_1001_ITH_FEA_XX.png",
+    "source_file": "1001_ITH_FEA_XX.wav",
+    "accent_label": "caucasian",
+    "emotion_name": "Fear",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id3823_spk1001_caucasian_Happy_1001_TAI_HAP_XX.png",
+    "source_file": "1001_TAI_HAP_XX.wav",
+    "accent_label": "caucasian",
+    "emotion_name": "Happy",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id5087_spk1001_caucasian_Neutral_1001_ITH_NEU_XX.png",
+    "source_file": "1001_ITH_NEU_XX.wav",
+    "accent_label": "caucasian",
+    "emotion_name": "Neutral",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  },
+  {
+    "image_path": "/Users/yujia/code/paper/outputs/wavlm_spectrograms_pretty_final/id6179_spk1001_caucasian_Sad_1001_IWW_SAD_XX.png",
+    "source_file": "1001_IWW_SAD_XX.wav",
+    "accent_label": "caucasian",
+    "emotion_name": "Sad",
+    "feature_shape": [
+      256,
+      256
+    ],
+    "colormap": "inferno_like",
+    "render_mode": "fft",
+    "representation": "conv"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "config_path": "/Users/yujia/code/paper/pretrained/pretrained_models.yaml",
+  "models": {
+    "ecapa_tdnn": {
+      "ok": true,
+      "repo_id": "speechbrain/spkrec-ecapa-voxceleb",
+      "local_dir": "/Users/yujia/code/paper/pretrained/ecapa-tdnn"
+    },
+    "wavlm": {
+      "ok": true,
+      "repo_id": "microsoft/wavlm-base-plus",
+      "local_dir": "/Users/yujia/code/paper/pretrained/wavlm"
+    },
+    "emotion2vec": {
+      "ok": true,
+      "repo_id": "emotion2vec/emotion2vec_plus_base",
+      "local_dir": "/Users/yujia/code/paper/pretrained/emotion2vec"
+    }
+  },
+  "checks": {
+    "wavlm": {
+      "ok": true,
+      "last_hidden_state_shape": [
+        1,
+        113,
+        768
+      ]
+    },
+    "ecapa_tdnn": {
+      "ok": true,
+      "embedding_shape": [
+        1,
+        1,
+        192
+      ]
+    },
+    "emotion2vec": {
+      "ok": true,
+      "loaded_from": "/Users/yujia/code/paper/pretrained/emotion2vec",
+      "result_preview": "[{'key': 'rand_key_2yW4Acq9GFz6Y', 'labels': ['生气/angry', '厌恶/disgusted', '恐惧/fearful', '开心/happy', '中立/neutral', '其他/other', '难过/sad', '吃惊/surprised', '<unk>'], 'scores': [1.0, 1.7739521657178514e-11, 3.2362621697062943e-12, 7.122364503731..."
+    }
+  },
+  "sample": {
+    "sample_index": 0,
+    "label_id": 0,
+    "sample_rate": 16000,
+    "waveform_shape": [
+      1,
+      36409
+    ]
+  }
+}

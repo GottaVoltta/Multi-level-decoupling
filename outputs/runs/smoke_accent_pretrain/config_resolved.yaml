@@ -1,0 +1,85 @@
+models:
+  ecapa_tdnn:
+    enabled: true
+    pretrained_id: speechbrain/spkrec-ecapa-voxceleb
+    local_dir: ./pretrained/ecapa-tdnn
+    freeze_backbone: false
+    run_device: cpu
+    channels: 512
+    embedding_dim: 768
+    dropout: 0.1
+  wavlm:
+    enabled: true
+    pretrained_id: microsoft/wavlm-base-plus
+    local_dir: ./pretrained/wavlm
+    freeze_backbone: true
+  emotion2vec:
+    enabled: true
+    pretrained_id: iic/emotion2vec_plus_base
+    hf_mirror_id: emotion2vec/emotion2vec_plus_base
+    local_dir: ./pretrained/emotion2vec
+    freeze_backbone: true
+    run_device: cpu
+    embedding_dim: 768
+accent_encoder:
+  num_accents: 3
+  hidden_dim: 768
+  latent_dim: 768
+  dropout: 0.1
+  recon_hidden_dim: 768
+fusion:
+  feature_dim: 768
+  confidence_hidden_dim: 256
+  modulation_hidden_dim: 768
+  uncertainty_scale: 768
+classifier:
+  hidden_dim: 512
+  dropout: 0.1
+  num_speakers: 90
+  num_emotions: 6
+adversarial:
+  lambda: 1.0
+  hidden_dim: 512
+  dropout: 0.1
+loss_weights:
+  task: 1.0
+  speaker_task: 0.0
+  emotion_task: 0.0
+  emotion_fusion: 0.0
+  accent_total: 1.0
+  recon: 1.0
+  independence: 0.0
+  independence_spk: 0.0
+  independence_emo: 0.0
+  vib_beta: 0.01
+  adversarial: 0.0
+  adv_spk: 0.0
+  adv_emo: 0.0
+dataset:
+  cache_dir: ./data
+  sample_rate: 16000
+  max_audio_seconds: 8.0
+  accent_mapping_path: ./data/accent_cremad/manifests/speaker_to_accent_id.yaml
+  manifest_path: ./data/accent_cremad/manifests/cremad_accent_balanced_by_accent.jsonl
+  limit_samples: null
+  offline_mode: true
+train:
+  seed: 42
+  train_split: train
+  epochs: 20
+  batch_size: 4
+  shuffle: true
+  drop_last: false
+  num_workers: 0
+  pin_memory: false
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  grad_clip_norm: 5.0
+  log_interval: 10
+  max_steps: null
+  output_dir: ./outputs
+  save_full_model: false
+  trainable_modules:
+  - accent_encoder
+  - acc_projector
+  - reconstructor

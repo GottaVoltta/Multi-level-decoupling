@@ -1,0 +1,155 @@
+{
+  "full": {
+    "num_samples": 7360,
+    "num_speakers": 90,
+    "by_accent": {
+      "african_american": 1804,
+      "asian": 568,
+      "caucasian": 4988
+    },
+    "by_emotion": {
+      "Anger": 1257,
+      "Disgust": 1257,
+      "Fear": 1257,
+      "Happy": 1257,
+      "Neutral": 1075,
+      "Sad": 1257
+    },
+    "by_accent_emotion": {
+      "african_american|Anger": 308,
+      "african_american|Disgust": 308,
+      "african_american|Fear": 308,
+      "african_american|Happy": 308,
+      "african_american|Neutral": 264,
+      "african_american|Sad": 308,
+      "asian|Anger": 97,
+      "asian|Disgust": 97,
+      "asian|Fear": 97,
+      "asian|Happy": 97,
+      "asian|Neutral": 83,
+      "asian|Sad": 97,
+      "caucasian|Anger": 852,
+      "caucasian|Disgust": 852,
+      "caucasian|Fear": 852,
+      "caucasian|Happy": 852,
+      "caucasian|Neutral": 728,
+      "caucasian|Sad": 852
+    }
+  },
+  "balanced": {
+    "num_samples": 1494,
+    "num_speakers": 90,
+    "by_accent": {
+      "african_american": 498,
+      "asian": 498,
+      "caucasian": 498
+    },
+    "by_emotion": {
+      "Anger": 249,
+      "Disgust": 249,
+      "Fear": 249,
+      "Happy": 249,
+      "Neutral": 249,
+      "Sad": 249
+    },
+    "by_accent_emotion": {
+      "african_american|Anger": 83,
+      "african_american|Disgust": 83,
+      "african_american|Fear": 83,
+      "african_american|Happy": 83,
+      "african_american|Neutral": 83,
+      "african_american|Sad": 83,
+      "asian|Anger": 83,
+      "asian|Disgust": 83,
+      "asian|Fear": 83,
+      "asian|Happy": 83,
+      "asian|Neutral": 83,
+      "asian|Sad": 83,
+      "caucasian|Anger": 83,
+      "caucasian|Disgust": 83,
+      "caucasian|Fear": 83,
+      "caucasian|Happy": 83,
+      "caucasian|Neutral": 83,
+      "caucasian|Sad": 83
+    }
+  },
+  "balanced_by_accent": {
+    "num_samples": 1704,
+    "num_speakers": 90,
+    "by_accent": {
+      "african_american": 568,
+      "asian": 568,
+      "caucasian": 568
+    },
+    "by_emotion": {
+      "Anger": 286,
+      "Disgust": 289,
+      "Fear": 296,
+      "Happy": 295,
+      "Neutral": 246,
+      "Sad": 292
+    },
+    "by_accent_emotion": {
+      "african_american|Anger": 93,
+      "african_american|Disgust": 85,
+      "african_american|Fear": 99,
+      "african_american|Happy": 108,
+      "african_american|Neutral": 86,
+      "african_american|Sad": 97,
+      "asian|Anger": 97,
+      "asian|Disgust": 97,
+      "asian|Fear": 97,
+      "asian|Happy": 97,
+      "asian|Neutral": 83,
+      "asian|Sad": 97,
+      "caucasian|Anger": 96,
+      "caucasian|Disgust": 107,
+      "caucasian|Fear": 100,
+      "caucasian|Happy": 90,
+      "caucasian|Neutral": 77,
+      "caucasian|Sad": 98
+    }
+  },
+  "paper_1715": {
+    "num_samples": 1715,
+    "num_speakers": 21,
+    "by_accent": {
+      "african_american": 650,
+      "asian": 492,
+      "caucasian": 573
+    },
+    "by_emotion": {
+      "Anger": 293,
+      "Disgust": 293,
+      "Fear": 293,
+      "Happy": 293,
+      "Neutral": 250,
+      "Sad": 293
+    },
+    "by_accent_emotion": {
+      "african_american|Anger": 111,
+      "african_american|Disgust": 111,
+      "african_american|Fear": 111,
+      "african_american|Happy": 111,
+      "african_american|Neutral": 95,
+      "african_american|Sad": 111,
+      "asian|Anger": 84,
+      "asian|Disgust": 84,
+      "asian|Fear": 84,
+      "asian|Happy": 84,
+      "asian|Neutral": 72,
+      "asian|Sad": 84,
+      "caucasian|Anger": 98,
+      "caucasian|Disgust": 98,
+      "caucasian|Fear": 98,
+      "caucasian|Happy": 98,
+      "caucasian|Neutral": 83,
+      "caucasian|Sad": 98
+    }
+  },
+  "class_map": {
+    "african_american": 0,
+    "asian": 1,
+    "caucasian": 2
+  }
+}

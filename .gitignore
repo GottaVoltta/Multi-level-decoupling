@@ -1,0 +1,42 @@
+# Python bytecode and local caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.ipynb_checkpoints/
+.cache/
+.uv-cache/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+ENV/
+activate/*
+!activate/.gitignore
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Model weights and checkpoints
+pretrained/**/*.bin
+pretrained/**/*.pt
+pretrained/**/*.pth
+pretrained/**/*.ckpt
+pretrained/**/*.safetensors
+pretrained/**/*.onnx
+outputs/checkpoints/
+outputs/runs/**/checkpoints/
+outputs/**/*.bin
+outputs/**/*.pt
+outputs/**/*.pth
+outputs/**/*.ckpt
+outputs/**/*.safetensors
+outputs/**/*.onnx
+
+# Downloaded dataset cache shards
+data/**/*.arrow

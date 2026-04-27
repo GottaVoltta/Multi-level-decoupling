@@ -1,0 +1,30 @@
+version: 1
+
+models:
+  ecapa_tdnn:
+    family: ecapa-tdnn
+    primary_source: huggingface
+    model_id: speechbrain/spkrec-ecapa-voxceleb
+    local_dir: pretrained/ecapa-tdnn
+    loader_hint: speechbrain.inference.speaker.EncoderClassifier.from_hparams
+    sample_rate_hz: 16000
+    notes: Speaker embedding model on VoxCeleb.
+
+  wavlm:
+    family: wavlm
+    primary_source: huggingface
+    model_id: microsoft/wavlm-base-plus
+    local_dir: pretrained/wavlm
+    loader_hint: transformers.WavLMModel.from_pretrained
+    sample_rate_hz: 16000
+    notes: General acoustic representation backbone.
+
+  emotion2vec:
+    family: emotion2vec
+    primary_source: modelscope
+    model_id: iic/emotion2vec_plus_base
+    mirror_model_id: emotion2vec/emotion2vec_plus_base
+    local_dir: pretrained/emotion2vec
+    loader_hint: funasr.AutoModel(model=...)
+    sample_rate_hz: 16000
+    notes: Use modelscope id by default; huggingface mirror is listed above.

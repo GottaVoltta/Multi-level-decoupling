@@ -1,0 +1,45 @@
+{
+  "run_name": "smoke_accent_paper1715",
+  "start_time": "2026-04-27 18:25:04",
+  "command": "train.py --config ./configs/accent_encoder_pretrain_paper1715.yaml --device cpu --max_steps 1 --run_name smoke_accent_paper1715",
+  "device": "cpu",
+  "batches_per_epoch": 429,
+  "max_steps": 1,
+  "parameter_count": {
+    "total": 115705583,
+    "trainable": 4141059,
+    "frozen": 111564524
+  },
+  "train_hparams": {
+    "epochs": 20,
+    "batch_size": 4,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "grad_clip_norm": 5.0,
+    "seed": 42
+  },
+  "dataset": {
+    "cache_dir": "./data",
+    "sample_rate": 16000,
+    "max_audio_seconds": 8.0,
+    "accent_mapping_path": "./data/accent_cremad/manifests/speaker_to_accent_id_paper_1715.yaml",
+    "manifest_path": "./data/accent_cremad/manifests/cremad_accent_paper_1715.jsonl",
+    "num_speakers": 21,
+    "num_emotions": 6
+  },
+  "loss_weights": {
+    "task": 1.0,
+    "speaker_task": 0.0,
+    "emotion_task": 0.0,
+    "emotion_fusion": 0.0,
+    "accent_total": 1.0,
+    "recon": 1.0,
+    "independence": 0.0,
+    "independence_spk": 0.0,
+    "independence_emo": 0.0,
+    "vib_beta": 0.01,
+    "adversarial": 0.0,
+    "adv_spk": 0.0,
+    "adv_emo": 0.0
+  }
+}
